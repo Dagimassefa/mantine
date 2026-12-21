@@ -3,13 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "node init && next build && echo 'mantine.dev' > out/CNAME && echo '' > out/.nojekyll",
-    "build:alpha": "node init && next build && echo 'alpha.mantine.dev' > out/CNAME && echo '' > out/.nojekyll",
-    "build:v7": "node init && next build && echo 'v7.mantine.dev' > out/CNAME && echo '' > out/.nojekyll",
+    "build": "next build && echo 'mantine.dev' > out/CNAME && echo '' > out/.nojekyll",
+    "build:alpha": "next build && echo 'alpha.mantine.dev' > out/CNAME && echo '' > out/.nojekyll",
+    "build:v7": "next build && echo 'v7.mantine.dev' > out/CNAME && echo '' > out/.nojekyll",
     "clean": "rm -rf .next",
-    "dev": "node init && next dev -p 7545",
+    "dev": "next dev -p 7545",
     "postbuild": "next-sitemap",
-    "start": "node init && next start",
+    "start": "next start",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
