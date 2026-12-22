@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --port 4817",
-    "build": "next build && touch out/.nojekyll && echo 'help.mantine.dev' > out/CNAME",
-    "start": "next start",
+    "dev": "node init && next dev --port 4817",
+    "build": "node init && next build && touch out/.nojekyll && echo 'help.mantine.dev' > out/CNAME",
+    "start": "node init && next start",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
